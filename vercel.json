@@ -1,0 +1,12 @@
+{
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "devCommand": "npm run dev",
+  "installCommand": "npm install",
+  "functions": {
+    "api/recognize.js": {
+      "memory": 512,
+      "maxDuration": 30
+    }
+  }
+}
